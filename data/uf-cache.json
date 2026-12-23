@@ -2,6 +2,6 @@
   "value": 41590.13,
   "date": "2026-12-20T03:00:00.000Z",
   "source": "mindicador-diario",
-  "updatedAt": "2026-12-22T17:33:39.817Z",
-  "updateError": "This operation was aborted"
+  "updatedAt": "2026-12-23T17:17:01.923Z",
+  "updateError": "fetch failed"
 }
